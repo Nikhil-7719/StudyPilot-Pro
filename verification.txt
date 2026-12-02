@@ -1,0 +1,7 @@
+static day 5 MAE 0.486419 day 30 MAE 0.38616 final retention 0.917831 final mastery 0.966841
+adaptive day 5 MAE 0.495629 day 30 MAE 0.418407 final retention 0.938223 final mastery 0.975777
+Additional seed 7 [('static', 0.9264, 0.3595), ('adaptive', 0.93, 0.2828)]
+Additional seed 19 [('static', 0.9387, 0.2266), ('adaptive', 0.9426, 0.2694)]
+Additional seed 73 [('static', 0.9394, 0.298), ('adaptive', 0.9527, 0.3355)]
+53 HTTP checks passed; zero 500 responses; account isolation, model training, cycle rejection and budget assertions passed.
+Browser end-to-end attempt: BLOCKED by managed Chromium URLBlocklist policy (ERR_BLOCKED_BY_ADMINISTRATOR). No visual browser verification claimed. JavaScript syntax check passed via node --check. Docker build and public deployment not tested.
